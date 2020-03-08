@@ -7,5 +7,3 @@ Anyone researching on the subject eventually figures out that the main issue wit
 So, some action needed to be taken resulting in a single node handling all the twisting you’d ever wanted.
 QuatTwist simply connects to the transform you want to handle the twist and gathers all the relevant quaternion-based data for the calculation.
 It also provides additional controls as well as segmentation attributes which greatly reduces the need for additional nodes and twist-related networks.
-
-quatTwist is under the terms of the MIT License
