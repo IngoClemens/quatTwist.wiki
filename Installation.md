@@ -6,4 +6,4 @@ Also a log file will be created documenting the installation.
 
 If you need help during the installation see the included installation guide which can also be opened from the installer window.
 
-After the installation restart Maya. The **Constrain menu** in the rigging menu bar now contains the quatTwist menu items.
+After the installation restart Maya. The **Constrain menu** in the rigging menu bar now contains the **quatTwist** menu items.
